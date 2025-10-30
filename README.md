@@ -1,3 +1,44 @@
+# HIG
+
+* The two things I chose from HIG to impliment in my app was color and
+
+## Color
+
+
+Best practices
+
+Avoid using the same color to mean different things. Use color consistently throughout your interface, especially when you use it to help communicate information like status or interactivity. For example, if you use your brand color to indicate that a borderless button is interactive, using the same or similar color to stylize noninteractive text is confusing.
+
+https://developer.apple.com/design/human-interface-guidelines/color
+
+In my app, I wanted to incorporate color gradients while still make sure the user experience is clear and a smooth. I chose to make the two option cards different colors to indicate that they have a different purpose and will take you to different pages. I consistently used black for all loading indicators because my apps accent color is black. I intentionally used blue for the text on the cards that are action phrases because it suggests that you can take an action. 
+
+## Foundations - Color 
+
+
+Best practices
+
+Avoid using the same color to mean different things. Use color consistently throughout your interface, especially when you use it to help communicate information like status or interactivity. For example, if you use your brand color to indicate that a borderless button is interactive, using the same or similar color to stylize noninteractive text is confusing.
+
+https://developer.apple.com/design/human-interface-guidelines/color
+
+In my app, I wanted to incorporate color gradients while still make sure the user experience is clear and a smooth. I chose to make the two option cards different colors to indicate that they have a different purpose and will take you to different pages. I consistently used black for all loading indicators because my apps accent color is black. I intentionally used blue for the text on the cards that are action phrases because it suggests that you can take an action. 
+
+## Components - Layout and organization - Boxes
+
+Best practices
+
+Consider using padding and alignment to communicate additional grouping within a box. A box’s border is a distinct visual element — adding nested boxes to define subgroups can make your interface feel busy and constrained.
+
+Content
+
+Provide a succinct introductory title if it helps clarify the box’s contents. The appearance of a box helps people understand that its contents are related, but it might make sense to provide more detail about the relationship. Also, a title can help VoiceOver users predict the content they encounter within the box.
+
+https://developer.apple.com/design/human-interface-guidelines/boxes
+
+In my app, I’m displaying a lot of data so I chose to use boxes to organize it. I chose not to include titles because each box consistently shows a quote, the author, and an action phrase, which makes the content self-explanatory. I aligned all elements neatly without nesting additional boxes. To improve usability, I made the entire box clickable and made it obvious when an action could be taken.
+
+
 # Welcome to your Expo app 👋
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).

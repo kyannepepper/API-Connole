@@ -4,13 +4,12 @@ import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 
 interface LoadingScreenProps {
   message?: string;
-  color?: string;
 }
 
-export default function LoadingScreen({ message = 'Loading...', color = '#007AFF' }: LoadingScreenProps) {
+export default function LoadingScreen({ message = 'Loading...' }: LoadingScreenProps) {
   return (
     <View style={styles.container}>
-      <ActivityIndicator size="large" color={color} />
+      <ActivityIndicator size="large" color="#000000ff" />
       <Text style={styles.text}>{message}</Text>
     </View>
   );

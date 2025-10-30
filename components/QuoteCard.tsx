@@ -50,7 +50,7 @@ const styles = StyleSheet.create({
   },
   authorText: {
     fontSize: 16,
-    color: '#555',
+    color: '#acacacff',
     textAlign: 'center',
   },
   hintText: {
