@@ -10,7 +10,7 @@ Avoid using the same color to mean different things. Use color consistently thro
 
 https://developer.apple.com/design/human-interface-guidelines/color
 
-In my app, I wanted to incorporate color gradients while still make sure the user experience is clear and a smooth. I chose to make the two option cards different colors to indicate that they have a different purpose and will take you to different pages. I consistently used black for all loading indicators because my apps accent color is black. I intentionally used blue for the text on the cards that are action phrases because it suggests that you can take an action. 
+In my app, I wanted to incorporate color gradients while still making sure the user experience is clear and a smooth. I chose to make the two option cards different colors to indicate that they have a different purpose and will take you to different pages. I consistently used black for all loading indicators because my apps accent color is black. I intentionally used blue for the text on the cards that are action phrases because it suggests that you can take an action. 
 
 ## Components - Layout and organization - Boxes
 
